@@ -1,0 +1,10 @@
+{
+  "apiBaseUrl": "http://127.0.0.1:8000",
+  "chartSettings": {
+    "ayanamsa": "lahiri",
+    "houseSystem": "whole_sign"
+  },
+  "transitSettings": {
+    "timezone": "Asia/Kolkata"
+  }
+}
